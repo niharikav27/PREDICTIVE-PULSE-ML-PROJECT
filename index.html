@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Heart Disease Prediction</title>
+</head>
+
+<body>
+
+<h2>Heart Disease Prediction</h2>
+
+<form action="/predict" method="post">
+
+Age: <input type="text" name="age"><br><br>
+Gender (1=Male 0=Female): <input type="text" name="gender"><br><br>
+Height: <input type="text" name="height"><br><br>
+Weight: <input type="text" name="weight"><br><br>
+Systolic BP: <input type="text" name="ap_hi"><br><br>
+Diastolic BP: <input type="text" name="ap_lo"><br><br>
+Cholesterol: <input type="text" name="cholesterol"><br><br>
+Glucose: <input type="text" name="gluc"><br><br>
+Smoke: <input type="text" name="smoke"><br><br>
+Alcohol: <input type="text" name="alco"><br><br>
+Active: <input type="text" name="active"><br><br>
+
+<input type="submit" value="Predict">
+
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
